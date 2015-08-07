@@ -1,6 +1,6 @@
 # SQCT 
 
-Software for exact and approximate synthesis of single qubit circuits using Clifford and T gate library. Based on ideas developed in http://arxiv.org/pdf/1212.6964.pdf. Uses number theoretic methods to find T-optimal approximations. Results of approximating single qubit rotations R_z(Pi/2^k) with sqct 2.0 are available [online](https://www.google.com/fusiontables/DataSource?docid=1t4wMvvYKiRs1VUbsrHg70nXlQV8DjEtA5ojlhbk); example of approximating R_z(0.1) available [here](https://www.google.com/fusiontables/DataSource?docid=101pT3EmSKV-E69XvFsj1fef44zppPF2bx1Jifk0). 
+Software for exact and approximate synthesis of single qubit circuits using Clifford and T gate library. Based on ideas developed in http://arxiv.org/pdf/1212.6964.pdf. Uses number theoretic methods to find T-optimal approximations. Results of approximating single qubit rotations `$R_z(\pi/2^k)$` with sqct 2.0 are available [online](https://www.google.com/fusiontables/DataSource?docid=1t4wMvvYKiRs1VUbsrHg70nXlQV8DjEtA5ojlhbk); example of approximating `$R_z(0.1)$` available [here](https://www.google.com/fusiontables/DataSource?docid=101pT3EmSKV-E69XvFsj1fef44zppPF2bx1Jifk0). 
 
 ## Basic usage for unitary approximation 
 
@@ -30,7 +30,7 @@ SQCT will create two files: `angles.txt` and `angles.txt.title`. First file cont
 
 There are other types of input files that can be used. Here one more example
 
-	# Request approximation of R_z rotations by angles of the form Pi/2^n for n in the interval [N0,N1)
+	# Request approximation of R_z rotations by angles of the form $\pi/2^n$ for n in the interval [N0,N1)
 	POW2
 	#Filename with approximation results
 	out/rz3-14.txt
