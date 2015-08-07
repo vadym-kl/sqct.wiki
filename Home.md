@@ -6,7 +6,7 @@ Software for exact and approximate synthesis of single qubit circuits using Clif
 
 * Create text file in.txt to specify the angles you wish to approximate: 
 
-		#Input file specifies a list of R_z rotations by angles to be approximated
+		#Input file specifies a list of $R_z$ rotations by angles to be approximated
 		ANGLES
 		#Filename with approximation results
 		angles.txt
@@ -14,7 +14,7 @@ Software for exact and approximate synthesis of single qubit circuits using Clif
 		0
 		#Maximal number of T gates to use for approximation
 		90
-		# 0.1 radians, angle will be labelled as a1 in the output file  
+		# $0.1$ radians, angle will be labelled as a1 in the output file  
 		0.1 a1
 		0.01 a2
 		0.001 a3 
@@ -44,7 +44,7 @@ There are other types of input files that can be used. Here one more example
 
 And the second one:
 
-	# Request approximation of R_z rotations by angles of the form 2*Pi*k/n for k in the interval [k1,k2)
+	# Request approximation of R_z rotations by angles of the form $2\pi k/n$ for k in the interval [k1,k2)
 	UNIFORM
 	#Filename with approximation results
 	out/uni.txt
